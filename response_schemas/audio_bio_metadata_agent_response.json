@@ -1,0 +1,80 @@
+{
+  "agent_name": "Audio & Bio Metadata Agent",
+  "agent_id": "699e7d587a461c5875f33714",
+  "description": "Gathers audio feature metadata (pitch range, timbre, vocal style, tempo characteristics) and artist biographical info (genre, nationality, discography highlights, vocal classification) from music databases and wikis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "artist_name": "string",
+      "audio_metadata": {
+        "pitch_range": "string",
+        "timbre_characteristics": [
+          "string"
+        ],
+        "vocal_style": [
+          "string"
+        ],
+        "common_keys": [
+          "string"
+        ],
+        "tempo_characteristics": "string"
+      },
+      "biography": {
+        "full_name": "string",
+        "nationality": "string",
+        "genres": [
+          "string"
+        ],
+        "active_years": "string",
+        "vocal_classification": "string",
+        "career_highlights": [
+          "string"
+        ],
+        "notable_performances": [
+          "string"
+        ],
+        "awards": [
+          "string"
+        ]
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "artist_name": "sample string",
+      "audio_metadata": {
+        "pitch_range": "sample string",
+        "timbre_characteristics": [
+          "sample string"
+        ],
+        "vocal_style": [
+          "sample string"
+        ],
+        "common_keys": [
+          "sample string"
+        ],
+        "tempo_characteristics": "sample string"
+      },
+      "biography": {
+        "full_name": "sample string",
+        "nationality": "sample string",
+        "genres": [
+          "sample string"
+        ],
+        "active_years": "sample string",
+        "vocal_classification": "sample string",
+        "career_highlights": [
+          "sample string"
+        ],
+        "notable_performances": [
+          "sample string"
+        ],
+        "awards": [
+          "sample string"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "agent_name": "Licensing & Source Agent",
+  "agent_id": "699e7d58c9b34476ada16554",
+  "description": "Researches dataset licensing terms (Creative Commons, royalty-free, commercial use restrictions), source reliability, and legal usage rights for each vocal dataset found",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "artist_name": "string",
+      "licensing_info": [
+        {
+          "source_name": "string",
+          "license_type": "string",
+          "commercial_use": "string",
+          "attribution_required": "boolean",
+          "restrictions": "string",
+          "source_reliability": "string",
+          "license_url": "string"
+        }
+      ],
+      "general_copyright_status": "string",
+      "ml_research_datasets": [
+        {
+          "dataset_name": "string",
+          "license": "string",
+          "url": "string"
+        }
+      ],
+      "overall_usability_rating": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "artist_name": "sample string",
+      "licensing_info": [
+        {
+          "source_name": "sample string",
+          "license_type": "sample string",
+          "commercial_use": "sample string",
+          "attribution_required": false,
+          "restrictions": "sample string",
+          "source_reliability": "sample string",
+          "license_url": "sample string"
+        }
+      ],
+      "general_copyright_status": "sample string",
+      "ml_research_datasets": [
+        {
+          "dataset_name": "sample string",
+          "license": "sample string",
+          "url": "sample string"
+        }
+      ],
+      "overall_usability_rating": "sample string"
+    }
+  }
+}

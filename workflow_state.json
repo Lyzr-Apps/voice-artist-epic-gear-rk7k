@@ -1,0 +1,51 @@
+{
+  "app_name": "VoiceMatch - Artist Voice Matching Dataset Agent",
+  "workflow_type": "manager-subagent",
+  "created_at": "2026-02-25",
+  "agents": {
+    "manager": {
+      "agent_id": "699e7d76afdc74dd12d77d12",
+      "name": "Dataset Coordinator Manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "699e7d58b314849254ccc1b4",
+        "699e7d587a461c5875f33714",
+        "699e7d58c9b34476ada16554"
+      ],
+      "response_schema": "response_schemas/dataset_coordinator_manager_response.json"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "699e7d58b314849254ccc1b4",
+        "name": "Vocal Dataset Finder Agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "response_schema": "response_schemas/vocal_dataset_finder_agent_response.json"
+      },
+      {
+        "agent_id": "699e7d587a461c5875f33714",
+        "name": "Audio & Bio Metadata Agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "response_schema": "response_schemas/audio_bio_metadata_agent_response.json"
+      },
+      {
+        "agent_id": "699e7d58c9b34476ada16554",
+        "name": "Licensing & Source Agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "response_schema": "response_schemas/licensing_source_agent_response.json"
+      }
+    ]
+  },
+  "primary_agent_id": "699e7d76afdc74dd12d77d12"
+}

@@ -1,0 +1,48 @@
+{
+  "agent_name": "Vocal Dataset Finder Agent",
+  "agent_id": "699e7d58b314849254ccc1b4",
+  "description": "Searches the web for acapella/isolated vocal tracks, stems, and direct download links from repositories like MUSDB, Vocals-only archives, remix stems sites, and open audio dataset platforms",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "artist_name": "string",
+      "tracks_found": [
+        {
+          "track_name": "string",
+          "source": "string",
+          "format": "string",
+          "duration": "string",
+          "download_link": "string",
+          "quality_rating": "string",
+          "is_free": "boolean"
+        }
+      ],
+      "total_tracks": "number",
+      "search_sources_checked": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "artist_name": "sample string",
+      "tracks_found": [
+        {
+          "track_name": "sample string",
+          "source": "sample string",
+          "format": "sample string",
+          "duration": "sample string",
+          "download_link": "sample string",
+          "quality_rating": "sample string",
+          "is_free": false
+        }
+      ],
+      "total_tracks": 0,
+      "search_sources_checked": [
+        "sample string"
+      ]
+    }
+  }
+}

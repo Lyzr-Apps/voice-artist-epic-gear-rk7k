@@ -1,0 +1,122 @@
+{
+  "agent_name": "Dataset Coordinator Manager",
+  "agent_id": "699e7d76afdc74dd12d77d12",
+  "description": "Coordinates sub-agents to research vocal datasets, metadata, and licensing simultaneously; aggregates all findings into structured artist dataset cards",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "query": "string",
+      "total_artists": "number",
+      "total_tracks_found": "number",
+      "tracks_with_clear_licensing": "number",
+      "artists": [
+        {
+          "artist_name": "string",
+          "bio_summary": "string",
+          "nationality": "string",
+          "genres": [
+            "string"
+          ],
+          "vocal_classification": "string",
+          "vocal_tracks": [
+            {
+              "track_name": "string",
+              "source": "string",
+              "format": "string",
+              "duration": "string",
+              "download_link": "string",
+              "quality_rating": "string",
+              "is_free": "boolean"
+            }
+          ],
+          "audio_metadata": {
+            "pitch_range": "string",
+            "timbre_characteristics": [
+              "string"
+            ],
+            "vocal_style": [
+              "string"
+            ],
+            "common_keys": [
+              "string"
+            ]
+          },
+          "licensing": [
+            {
+              "source_name": "string",
+              "license_type": "string",
+              "commercial_use": "string",
+              "attribution_required": "boolean"
+            }
+          ],
+          "overall_license_status": "string"
+        }
+      ],
+      "filters_applied": {
+        "genre": "string",
+        "region": "string",
+        "dataset_type": "string",
+        "license_preference": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "query": "sample string",
+      "total_artists": 0,
+      "total_tracks_found": 0,
+      "tracks_with_clear_licensing": 0,
+      "artists": [
+        {
+          "artist_name": "sample string",
+          "bio_summary": "sample string",
+          "nationality": "sample string",
+          "genres": [
+            "sample string"
+          ],
+          "vocal_classification": "sample string",
+          "vocal_tracks": [
+            {
+              "track_name": "sample string",
+              "source": "sample string",
+              "format": "sample string",
+              "duration": "sample string",
+              "download_link": "sample string",
+              "quality_rating": "sample string",
+              "is_free": false
+            }
+          ],
+          "audio_metadata": {
+            "pitch_range": "sample string",
+            "timbre_characteristics": [
+              "sample string"
+            ],
+            "vocal_style": [
+              "sample string"
+            ],
+            "common_keys": [
+              "sample string"
+            ]
+          },
+          "licensing": [
+            {
+              "source_name": "sample string",
+              "license_type": "sample string",
+              "commercial_use": "sample string",
+              "attribution_required": false
+            }
+          ],
+          "overall_license_status": "sample string"
+        }
+      ],
+      "filters_applied": {
+        "genre": "sample string",
+        "region": "sample string",
+        "dataset_type": "sample string",
+        "license_preference": "sample string"
+      }
+    }
+  }
+}

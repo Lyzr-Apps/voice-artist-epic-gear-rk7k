@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Artist Search Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Dataset Coordinator Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "vocal_finder_agent",
+      "type": "Agent",
+      "label": "Vocal Dataset Finder Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "audio_bio_agent",
+      "type": "Agent",
+      "label": "Audio & Bio Metadata Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "licensing_agent",
+      "type": "Agent",
+      "label": "Licensing & Source Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Aggregated Dataset Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "vocal_finder_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "audio_bio_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "licensing_agent"
+    },
+    {
+      "source": "vocal_finder_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "audio_bio_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "licensing_agent",
+      "target": "output_node"
+    }
+  ]
+}
